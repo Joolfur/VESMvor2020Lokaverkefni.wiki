@@ -43,7 +43,23 @@
     analogWrite(9, map(sensorValue, 0, 1023, 0, 255));   
     * Færibreyturnar í map fallinu eru 0 - 255 afþví að það er allt týpa af birti á LED skalanum(0 er myrkur og 255 er bjartast)   
   
-6
+6. Ultrasonic Distance Sensor í TinkerCad Projects (5%)
+
+    i. Breyttu kóðanum þannig að hann vinnur eingöngu með sentimetra.    
+    * https://www.tinkercad.com/things/bfRejWfnAv7-ultrasonic-distance-sensor/editel?lessonid=EAYGNT8JL6UYXE2&projectid=OMOZACHJ9IR8LRE&collectionid=OMOZACHJ9IR8LRE&tenant=circuits#/lesson-viewer   
+    ii. Hvað gerir timeout í eftirfarandi falli? pulseIn(pin, value, timeout);
+    * Það slekkur á pinnanum    
+  
+7. Project 6: Light Theremin (hátalari og ljósviðnám) í TinkerCad Projects (5%)   
+https://www.tinkercad.com/things/jK1P3z87KTM-writing-the-code/editel?lessonid=EB8JCU4ISCBWMLM&projectid=OF1PIRKISCC2EOG&collectionid=OMOZACHJ9IR8LRE&tenant=circuits#/lesson-viewer
+    i. Hvað er verkhlutfall (e. duty cycle) og hvernig tengist það tíðni (e. frequency)?   
+    * Verkhlutfall er hlutfalls tíma sem hlutur er aktívur eða óaktívur það tengist tíðni þannig að tíðni er annað hvort aktív eða óaktív og er þá hægt að mæla það með 1 og 0 eins og 101010 er 1/2 aktív og 1/2 óaktív af tímanum sem leið.
+    ii. Tíðni (e. frequnzy) er mæld í Hertz (Hz). Útskýrðu hvernig það er gert.    
+    * Tíðni 
+
+
+
+
     
 
     
